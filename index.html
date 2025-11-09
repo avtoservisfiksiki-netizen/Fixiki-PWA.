@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fixiki Service — PWA shell</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0e1518">
+  <script>
+    const HOST = "https://avtoservisfiksiki-netizen.github.io/Srm-servis/";
+    if (location.href === location.origin + '/' || location.pathname === '/index.html') {
+      window.location.replace(HOST);
+    }
+  </script>
+</head>
+<body style="background:#0e1518;color:#fff;display:flex;align-items:center;justify-content:center;height:100vh">
+  <div style="text-align:center">
+    <h2>Fixiki Service</h2>
+    <p>Відкриваємо CRM… Якщо нічого не відбувається — <a href="https://avtoservisfiksiki-netizen.github.io/Srm-servis/" style="color:#2f9cff">натисніть тут</a>.</p>
+  </div>
+</body>
+</html>

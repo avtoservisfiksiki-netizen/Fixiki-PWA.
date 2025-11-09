@@ -1,0 +1,12 @@
+{
+  "packageId": "ua.fixiki.cto",
+  "host": "avtoservisfiksiki-netizen.github.io",
+  "name": "Fixiki Service",
+  "launcherName": "Fixiki Service",
+  "iconUrl": "https://avtoservisfiksiki-netizen.github.io/Srm-servis/icon-512.png",
+  "themeColor": "#0e1518",
+  "backgroundColor": "#0e1518",
+  "display": "standalone",
+  "startUrl": "https://avtoservisfiksiki-netizen.github.io/Srm-servis/",
+  "enableSiteSettingsShortcut": true
+}

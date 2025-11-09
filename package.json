@@ -1,0 +1,12 @@
+{
+  "name": "fiksiki-twa",
+  "version": "1.0.0",
+  "description": "Bubblewrap project for Fixiki Service PWA",
+  "scripts": {
+    "init": "bubblewrap init --manifest=https://avtoservisfiksiki-netizen.github.io/Srm-servis/manifest.json",
+    "build": "bubblewrap build"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
